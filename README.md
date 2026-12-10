@@ -1,6 +1,6 @@
 # CodeBunker MCP Plugin
 
-Connect **CodeBunker Desktop** directly to your AI agent workspace via MCP so your agents can archive reusable code to your local Vault, create recovery checkpoints before complex refactors, analyze files, convert structures with CodeMorph, log project notes, and manage time tracking—all local-first.
+Official MCP plugin for **CodeBunker Desktop**, compatible with **Google Antigravity** and standard Model Context Protocol (MCP) agent environments. Archive reusable code to your local Vault, create recovery checkpoints before complex refactors, analyze files, convert structures with CodeMorph, log project notes, and manage time tracking—all local-first.
 
 ## Capabilities
 
@@ -32,3 +32,7 @@ Connect **CodeBunker Desktop** directly to your AI agent workspace via MCP so yo
 - **CodeBunker Desktop offline:** Launch CodeBunker Desktop and retry your prompt.
 - **Pairing required:** Approve the pairing prompt inside CodeBunker Desktop, or manage pairing from **Settings → Extensions → Antigravity Plugin (AGY)**.
 - **`cbk-agy` not found:** Ensure the `cbk-agy` binary is installed and available on your `PATH`, then restart the MCP server from Antigravity Customizations.
+
+---
+
+*Disclaimer: CodeBunker is an independent product. All third-party product names and trademarks belong to their respective owners.*
