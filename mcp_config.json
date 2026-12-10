@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "codebunker": {
+      "command": "cbk-agy",
+      "args": ["mcp"]
+    }
+  }
+}

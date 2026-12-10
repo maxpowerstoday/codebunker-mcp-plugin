@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+*.log
+*.exe
+*.dll
+*.so
+*.dylib
+.codebunker/
+target/
+antigravity_pairing.json

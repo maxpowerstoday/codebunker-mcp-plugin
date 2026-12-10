@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "codebunker",
+  "displayName": "CodeBunker",
+  "version": "1.0.0",
+  "description": "Local-first engineering companion for CodeBunker: save snippets to Vault, create AI pre-flight recovery snapshots, analyze code, and log project notes.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "CodeBunker",
+    "url": "https://codebunker.dev"
+  },
+  "homepage": "https://codebunker.dev",
+  "repository": "https://github.com/maxpowerstoday/codebunker-mcp-plugin",
+  "suggestedPrompts": [
+    "Create an AI pre-flight recovery snapshot in CodeBunker before refactoring",
+    "Save the current file to my CodeBunker Vault with a summary note",
+    "Check my CodeBunker workspace status and log an architecture note"
+  ]
+}

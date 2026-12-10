@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="cb-bg" x1="2" y1="2" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#143D6B"/>
+      <stop offset="55%" stop-color="#0A2240"/>
+      <stop offset="100%" stop-color="#051224"/>
+    </linearGradient>
+    <linearGradient id="cb-rim" x1="10" y1="6" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6CEAFF"/>
+      <stop offset="50%" stop-color="#1A8CE0"/>
+      <stop offset="100%" stop-color="#0B4C8C"/>
+    </linearGradient>
+    <linearGradient id="cb-hinge" x1="5" y1="8" x2="17" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#70ECFF"/>
+      <stop offset="48%" stop-color="#1E8FE3"/>
+      <stop offset="100%" stop-color="#0D4F91"/>
+    </linearGradient>
+    <linearGradient id="cb-wheel" x1="16" y1="14" x2="27" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#78EFFF"/>
+      <stop offset="100%" stop-color="#1782D4"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="36" height="36" rx="8" fill="url(#cb-bg)" stroke="#2374B8" stroke-width="1"/>
+  <circle cx="21.5" cy="20" r="13.5" fill="#07192E" stroke="url(#cb-rim)" stroke-width="2.4"/>
+  <circle cx="21.5" cy="20" r="11.2" stroke="#15508A" stroke-width="0.7" opacity="0.8"/>
+
+  <circle cx="21.5" cy="6.6" r="0.85" fill="#0A2B4F" stroke="#7AEFFF" stroke-width="0.45"/>
+  <circle cx="31.0" cy="10.5" r="0.85" fill="#0A2B4F" stroke="#7AEFFF" stroke-width="0.45"/>
+  <circle cx="34.9" cy="20.0" r="0.85" fill="#0A2B4F" stroke="#7AEFFF" stroke-width="0.45"/>
+  <circle cx="31.0" cy="29.5" r="0.85" fill="#0A2B4F" stroke="#7AEFFF" stroke-width="0.45"/>
+  <circle cx="21.5" cy="33.4" r="0.85" fill="#0A2B4F" stroke="#7AEFFF" stroke-width="0.45"/>
+
+  <path d="M26 14.5 L28.5 14.5 L30.5 12.5" stroke="#42D7FF" stroke-width="0.9" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="30.8" cy="12.2" r="0.8" fill="#6CEAFF"/>
+  <path d="M27.5 19.5 L31.2 19.5" stroke="#42D7FF" stroke-width="0.9" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="31.5" cy="19.5" r="0.8" fill="#6CEAFF"/>
+  <path d="M26 25.5 L28.5 25.5 L30.3 27.3" stroke="#42D7FF" stroke-width="0.9" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="30.6" cy="27.6" r="0.8" fill="#6CEAFF"/>
+
+  <g stroke="url(#cb-wheel)" stroke-width="1.6" stroke-linecap="round">
+    <line x1="21.5" y1="12.8" x2="21.5" y2="15.2"/>
+    <line x1="21.5" y1="24.8" x2="21.5" y2="27.2"/>
+    <line x1="14.3" y1="20.0" x2="16.7" y2="20.0"/>
+    <line x1="26.3" y1="20.0" x2="28.7" y2="20.0"/>
+    <line x1="16.4" y1="14.9" x2="18.1" y2="16.6"/>
+    <line x1="24.9" y1="23.4" x2="26.6" y2="25.1"/>
+    <line x1="26.6" y1="14.9" x2="24.9" y2="16.6"/>
+    <line x1="18.1" y1="23.4" x2="16.4" y2="25.1"/>
+  </g>
+  <circle cx="21.5" cy="20" r="4.6" fill="#081C33" stroke="url(#cb-wheel)" stroke-width="1.8"/>
+  <circle cx="21.5" cy="20" r="1.7" fill="#6CEAFF"/>
+
+  <path d="M5.5 11.2 C5.5 10.1 6.4 9.2 7.5 9.2 L16.2 9.2 C17.1 9.2 17.8 9.9 17.8 10.8 L17.8 12.6 C17.8 13.5 17.1 14.2 16.2 14.2 L13.4 14.2 C12.4 14.2 11.6 15.0 11.6 16.0 L11.6 24.0 C11.6 25.0 12.4 25.8 13.4 25.8 L16.2 25.8 C17.1 25.8 17.8 26.5 17.8 27.4 L17.8 29.2 C17.8 30.1 17.1 30.8 16.2 30.8 L7.5 30.8 C6.4 30.8 5.5 29.9 5.5 28.8 L5.5 26.2 C5.5 25.4 6.1 24.8 6.9 24.8 L8.0 24.8 L8.0 15.2 L6.9 15.2 C6.1 15.2 5.5 14.6 5.5 13.8 Z"
+        fill="url(#cb-hinge)" stroke="#06172B" stroke-width="1"/>
+  <rect x="4.8" y="9.4" width="3.0" height="5.4" rx="1.2" fill="url(#cb-hinge)" stroke="#06172B" stroke-width="0.8"/>
+  <rect x="4.8" y="25.2" width="3.0" height="5.4" rx="1.2" fill="url(#cb-hinge)" stroke="#06172B" stroke-width="0.8"/>
+</svg>
