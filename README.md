@@ -13,8 +13,8 @@ Official MCP plugin for **CodeBunker Desktop**, compatible with **Google Antigra
 
 ## Requirements
 
-1. **CodeBunker Desktop** installed and running on your machine ([codebunker.dev](https://codebunker.dev)).
-2. The official **`cbk-agy`** companion binary available on your system `PATH` (distributed with CodeBunker Desktop).
+1. **CodeBunker Desktop** (Windows) installed and running on your machine ([codebunker.dev](https://codebunker.dev)).
+2. The official **`cbk-agy`** companion binary available on your system `PATH` (automatically installed and registered on `PATH` by the CodeBunker Desktop installer).
 3. One-time pairing approval in CodeBunker Desktop on first connection.
 
 ## Example Prompts
