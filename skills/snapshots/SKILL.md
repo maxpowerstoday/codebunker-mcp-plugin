@@ -21,5 +21,5 @@ Use the `codebunker_snapshot` MCP tool from the `codebunker` server to capture s
 ## Workflow
 
 1. Pass `project_dir` pointing to the active workspace root, a clear `message` describing the milestone, and the appropriate `snapshot_type`.
-2. If CodeBunker Desktop is offline, notify the user to start CodeBunker Desktop before proceeding with destructive changes.
+2. If CodeBunker Desktop is offline, notify the user to start CodeBunker Desktop before proceeding with high-impact changes.
 3. Confirm the created snapshot ID and message back to the user.

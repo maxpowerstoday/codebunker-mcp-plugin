@@ -18,7 +18,7 @@ Use the `codebunker` MCP server tools to integrate Antigravity with the user's r
 - **`codebunker_note`**: Save a persistent engineering note linked to the active project (`text`, optional `title`).
 - **`codebunker_timer`**: Inspect (`action: "status"`) or toggle (`action: "toggle"`) the active project's time tracking session.
 - **`codebunker_open`**: Bring CodeBunker Desktop to the foreground, optionally focusing a specific view (`vault`, `skills`, `codemorph`, `analysis`, `dashboard`).
-- **`codebunker_doctor`**: Run a non-destructive diagnostic of CodeBunker Desktop connectivity, project sync, and (with `check_languages: true`) a read-only AST self-test across installed language packs.
+- **`codebunker_doctor`**: Run a diagnostic check of CodeBunker Desktop connectivity, project sync, and (with `check_languages: true`) a read-only AST self-test across installed language packs.
 - **`codebunker_speed`**: Measure real internet download speed, ping, and (with `include_upload: true`) upload speed via CodeBunker Live Monitor. Summarize the results concisely in Mbps and ms.
 
 ## Guidelines
